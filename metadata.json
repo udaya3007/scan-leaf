@@ -1,0 +1,7 @@
+{
+  "name": "FloraIntel - Advanced Botanical Scanner",
+  "description": "A high-fidelity plant identification and intelligence platform designed for farmers, medical professionals, citizens, and security forces.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
